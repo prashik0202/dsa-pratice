@@ -14,5 +14,28 @@
  */
 export function topKFrequent(nums: number[], k: number): number[] {
   // Write your solution here
-  throw new Error("Not implemented");
+  const result: number[] = [];
+  const countMap = new Map<number, number>();
+
+  for(const num of nums) {
+    countMap.set(num, (countMap.get(num) ?? 0) + 1);
+  }
+
+  // sorting the map on based value in descending order
+  /**
+   * map.entries() return map with [key,value] 
+   * ... spread operator converts to array
+   * eg.
+   *    {
+          [1, 3],
+          [2, 2],
+          [3, 1]
+        }
+
+      ==> [[1,3], [2,2], [3,1]]
+   */
+  const sorted = [...countMap.entries()].sort((a,b) => b[1] - a[1]);
+
+  return sorted.slice(0,k).map(([key]) => key);
+
 }

@@ -15,6 +15,20 @@
  * ▶ Watch:  npm run watch 21    (re-runs tests every time you save)
  */
 export function groupAnagrams(strs: string[]): string[][] {
-  // Write your solution here
-  throw new Error("Not implemented");
+
+  const sortedStrs = strs.map((s) => sortString(s));
+  
+  const anagramsMap = new Map<string, string[]>();
+
+  for (let i = 0; i < strs.length; i++) {
+    if(!anagramsMap.has(sortedStrs[i])) {
+      anagramsMap.set(sortedStrs[i], []);
+    }
+    anagramsMap.get(sortedStrs[i])!.push(strs[i]);
+  }
+  return Array.from(anagramsMap.values());
+}
+
+function sortString(s: string): string {
+  return s.split("").sort().join("");
 }

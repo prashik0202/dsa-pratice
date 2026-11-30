@@ -15,6 +15,16 @@
  * ▶ Watch:  npm run watch 24    (re-runs tests every time you save)
  */
 export function isPalindrome(s: string): boolean {
-  // Write your solution here
-  throw new Error("Not implemented");
+  
+  const filtered = s
+  .replace(/[^a-zA-Z0-9]/g, "")
+  .toLowerCase();
+
+  for(let i=0; i<filtered.length; i++) {
+    if(filtered[i] !== filtered[filtered.length - (i+1)]) {
+      return false;
+    }
+  }
+
+  return true;
 }
