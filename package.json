@@ -1,0 +1,22 @@
+{
+  "name": "dsa-practice",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Easy–medium DSA practice in TypeScript with tests and a progress tracker",
+  "scripts": {
+    "solve": "tsx scripts/cli.ts solve",
+    "watch": "tsx scripts/cli.ts watch",
+    "plan": "tsx scripts/cli.ts plan",
+    "progress": "tsx scripts/cli.ts progress",
+    "next": "tsx scripts/cli.ts next",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}

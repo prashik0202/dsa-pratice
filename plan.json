@@ -1,0 +1,64 @@
+{
+  "name": "3-Week DSA Plan",
+  "weeks": [
+    {
+      "title": "Week 1: Arrays, Strings, Hashing (the most important part)",
+      "sections": [
+        {
+          "title": "1. Arrays basics + Hashing (HashMap/HashSet)",
+          "problems": ["two-sum", "contains-duplicate", "valid-anagram", "group-anagrams", "top-k-frequent-elements", "product-of-array-except-self"]
+        },
+        {
+          "title": "2. Two Pointers",
+          "problems": ["valid-palindrome", "two-sum-ii-input-array-is-sorted", "3sum", "container-with-most-water", "move-zeroes", "remove-duplicates-from-sorted-array"]
+        },
+        {
+          "title": "3. Sliding Window",
+          "problems": ["best-time-to-buy-and-sell-stock", "longest-substring-without-repeating-characters", "maximum-sum-subarray-of-size-k", "longest-repeating-character-replacement", "minimum-window-substring"],
+          "notes": ["Minimum Window Substring is the hardest one here, so do it last."]
+        },
+        {
+          "title": "4. Prefix Sum + Kadane's",
+          "problems": ["maximum-subarray", "subarray-sum-equals-k", "range-sum-query-immutable"]
+        }
+      ]
+    },
+    {
+      "title": "Week 2: Searching, Sorting, Stack",
+      "sections": [
+        {
+          "title": "5. Binary Search (asked very often)",
+          "problems": ["binary-search", "search-insert-position", "find-first-and-last-position", "search-in-rotated-sorted-array", "find-minimum-in-rotated-sorted-array", "koko-eating-bananas"],
+          "notes": ["Koko Eating Bananas = the \"binary search on the answer\" pattern."]
+        },
+        {
+          "title": "6. Sorting",
+          "problems": ["sorting-algorithms", "sort-colors", "merge-intervals", "merge-sorted-array"],
+          "notes": [
+            "Know how Bubble, Selection, Insertion, Merge and Quick sort work, and their time complexity.",
+            "Be able to write Merge Sort and Quick Sort from memory."
+          ]
+        },
+        {
+          "title": "7. Stack",
+          "problems": ["valid-parentheses", "min-stack", "evaluate-reverse-polish-notation", "next-greater-element-i", "daily-temperatures", "implement-queue-using-stacks"],
+          "notes": ["Next Greater Element and Daily Temperatures are the monotonic-stack pattern."]
+        }
+      ]
+    },
+    {
+      "title": "Week 3: Linked List + Recursion",
+      "sections": [
+        {
+          "title": "8. Linked List",
+          "problems": ["reverse-linked-list", "merge-two-sorted-lists", "linked-list-cycle", "middle-of-the-linked-list", "remove-nth-node-from-end-of-list", "palindrome-linked-list", "intersection-of-two-linked-lists"],
+          "notes": ["Reverse Linked List: write both the iterative and the recursive version.", "Linked List Cycle uses fast & slow pointers."]
+        },
+        {
+          "title": "9. Recursion + Basic Backtracking",
+          "problems": ["fibonacci-number", "pow-x-n", "subsets", "permutations", "combination-sum"]
+        }
+      ]
+    }
+  ]
+}
